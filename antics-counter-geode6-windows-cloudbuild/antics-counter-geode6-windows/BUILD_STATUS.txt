@@ -1,0 +1,24 @@
+BUILD STATUS: SOURCE PROJECT PREPARED — NOT COMPILED
+
+Target: Windows x64
+Game: Geometry Dash 2.2091
+Geode: v6.0.0
+
+Included:
+- C++ macro import draft (GDR2 + text)
+- C++ trial/window search draft
+- Pause-menu entry, HUD, macro picker and results list draft
+- CSV export draft
+- Original recovered textures, font and seven SFX files
+- Original Windows DLL retained separately as an old-version reference only
+
+Not verified:
+- C++ compilation/linking against Geode v6.0.0
+- Game-frame clock correctness
+- GDR2 parsing against real user macro samples
+- Actual replay determinism / input injection
+- Full original UI, manual/bands/display/render tabs
+- TTR engine compatibility or behavior equivalence
+- In-game stability on GD 2.2091
+
+No ready-to-install .geode file is included.
