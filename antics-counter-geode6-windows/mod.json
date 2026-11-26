@@ -1,0 +1,118 @@
+{
+  "geode": "v6.0.0",
+  "gd": {
+    "win": "2.2091"
+  },
+  "id": "anticroom.antics-counter",
+  "name": "Antic's Counter",
+  "version": "1.0.0-rebuild.1",
+  "developer": "Community recreation (original mod by anticroom)",
+  "description": "Windows-only source recreation using recovered Antic's Counter assets. Not an official update or verified 1:1 replacement.",
+  "links": {
+    "community": "https://discord.gg/S7uhnCtGSU"
+  },
+  "tags": [
+    "gameplay",
+    "utility"
+  ],
+  "resources": {
+    "files": [
+      "resources/anticroom.antics-counter/AnticsPusab.ttf",
+      "resources/anticroom.antics-counter/Menu_btn.png",
+      "resources/anticroom.antics-counter/zoom_groove.png",
+      "resources/anticroom.antics-counter/zoom_thumb.png",
+      "resources/anticroom.antics-counter/zoom_thumb_sel.png",
+      "resources/anticroom.antics-counter/head_knob.png",
+      "resources/anticroom.antics-counter/death_marker.png",
+      "resources/anticroom.antics-counter/loop_flag.png",
+      "resources/anticroom.antics-counter/color_dot.png",
+      "resources/anticroom.antics-counter/input_block.png",
+      "resources/anticroom.antics-counter/input_block_sel.png",
+      "resources/anticroom.antics-counter/ghost_block.png",
+      "resources/anticroom.antics-counter/move_line.png",
+      "resources/anticroom.antics-counter/ruler_line.png",
+      "resources/anticroom.antics-counter/hold_bar.png",
+      "resources/anticroom.antics-counter/tab_bands.png",
+      "resources/anticroom.antics-counter/tab_counting.png",
+      "resources/anticroom.antics-counter/tab_display.png",
+      "resources/anticroom.antics-counter/tab_manual.png",
+      "resources/anticroom.antics-counter/tab_render.png",
+      "resources/anticroom.antics-counter/0f SFX.mp3",
+      "resources/anticroom.antics-counter/1f SFX.mp3",
+      "resources/anticroom.antics-counter/2f SFX.mp3",
+      "resources/anticroom.antics-counter/3f SFX.mp3",
+      "resources/anticroom.antics-counter/4f SFX.mp3",
+      "resources/anticroom.antics-counter/5f SFX.mp3",
+      "resources/anticroom.antics-counter/6f SFX.mp3"
+    ]
+  },
+  "settings": {
+    "counting-title": {
+      "type": "title",
+      "name": "Counting"
+    },
+    "horizon": {
+      "type": "int",
+      "name": "Survival horizon",
+      "description": "Extra frames to simulate after the shifted input before accepting it as working.",
+      "default": 40,
+      "min": 1,
+      "max": 1000
+    },
+    "max-offset": {
+      "type": "int",
+      "name": "Maximum search offset",
+      "description": "Maximum earlier/later frame offset searched for each input.",
+      "default": 24,
+      "min": 1,
+      "max": 240
+    },
+    "time-scale": {
+      "type": "float",
+      "name": "Counting speed",
+      "description": "Game scheduler time scale used while counting. Values above 1 run faster.",
+      "default": 8.0,
+      "min": 0.25,
+      "max": 20.0
+    },
+    "ding": {
+      "type": "bool",
+      "name": "Play window ding",
+      "default": true
+    },
+    "export-csv": {
+      "type": "bool",
+      "name": "Export CSV results",
+      "default": true
+    },
+    "display-title": {
+      "type": "title",
+      "name": "HUD"
+    },
+    "show-ms": {
+      "type": "bool",
+      "name": "Show milliseconds",
+      "default": true
+    },
+    "hud-scale": {
+      "type": "float",
+      "name": "HUD scale",
+      "default": 1.0,
+      "min": 0.5,
+      "max": 2.0
+    },
+    "hud-opacity": {
+      "type": "int",
+      "name": "HUD opacity",
+      "default": 220,
+      "min": 40,
+      "max": 255
+    },
+    "hud-corner": {
+      "type": "string",
+      "name": "HUD corner",
+      "default": "Top Left",
+      "one-of": ["Top Left", "Top Right", "Bottom Left", "Bottom Right"]
+    }
+  }
+}
